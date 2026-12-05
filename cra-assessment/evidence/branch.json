@@ -1,0 +1,131 @@
+{
+  "name": "main",
+  "commit": {
+    "sha": "ec68a1c81d10823dd1bdb70e4d72a224ad74a90d",
+    "node_id": "C_kwDOE50dLtoAKGVjNjhhMWM4MWQxMDgyM2RkMWJkYjcwZTRkNzJhMjI0YWQ3NGE5MGQ",
+    "commit": {
+      "author": {
+        "name": "Rahul Nagaraju",
+        "email": "67006642+RahulBenaka@users.noreply.github.com",
+        "date": "2026-11-05T10:23:19Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-05T10:23:19Z"
+      },
+      "message": "[RFmx][EVDO] Adding support for EVDO Personality in gRPC (#1300)\n\n### What does this Pull Request accomplish?\nAdds the metadata changes required to support EVDO personality\n\n### Why should this Pull Request be merged?\n\nAdding this as a part of WI: [Feature\n3923292](https://dev.azure.com/ni/DevCentral/_workitems/edit/3923292):\nAdd grpc-device support for RFmx EVDO\n\nAlso for a new personlity, needed to update the github runner (grpc-bot)\nwith feed locations.\nPR Link:\nhttps://dev.azure.com/ni/DevCentral/_git/ni-central/pullrequest/1482161\n\nAdding a new github skill for preparing the changes for adding a new\npersonality in rfmx.\nAdding a new github skill to fasten the build process and generating the\ngrpc server exe in local machine.\n\n### What testing has been done?\n\nCI + Ran the scrapigen tool and verified the changes\n\n---------\n\nCo-authored-by: rnagaraj <rahul.nagaraju@ni.com>",
+      "tree": {
+        "sha": "5f58eb53efcdb2ef18cb81cf0aa00aef2d2f4ba2",
+        "url": "https://api.github.com/repos/ni/grpc-device/git/trees/5f58eb53efcdb2ef18cb81cf0aa00aef2d2f4ba2"
+      },
+      "url": "https://api.github.com/repos/ni/grpc-device/git/commits/ec68a1c81d10823dd1bdb70e4d72a224ad74a90d",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq7FkXCRC1aQ7uu5UhlAAAbl8QAHpy7dkaLF7rowLp8iH42AfF\nV5aTauvRJ6EOtq2fbg38LVMnzwWISRURWpBDVhmdgwBSjIuQI6YyUCWKcfm+kXiI\nO5OTMfXQHGwOyE1v5EBOxJllx51u0SVcoyoYK1NJ8vdzc6nFW/yp3LTSpQb+T3mS\ncooG6wAJKn6RYoEjwCeYeCk5jfG+lRCfTqc4+f78f3N9hN9jSl7dI9t2MXU7unsK\nmThv0C9CyG9Eg4yj+LHOopJv7I/GIc8pvQ1VU6bzBF4L9xEe0oy+v6hb2O6RRL1K\nXGtXKT2AWRdXGy3AvOn+1PC9RrZN1cuKw4+cwPXbf9TYV9ek31xiSFd7jHSjDOnH\nS3PaG6lhKVBjf0g7RwS+FfgkYq2xCCpRi4dGk3a9EqpCXrA4Nvd6AG/VNAeqju78\nHKaK0EivF899xORh7Jalay8Q5n37Xz73V1xg2P1Mrp/XuVUq6eS9yM++tcd5uH6C\nL4uG95y63aysxtKQ0uPtRXbguLSpG08GBrJghJO2ZOvvCZEX+Tfk1mjsmKBFe3Vf\nq0iU4LFNERGEPjfG/qT6bnxqpwBrbx+ZmE5CZNBuw6oWknjm+CnlhF6uLO/vchai\nMNoSaHIofNtFNssrtfl3x1E9AHQZV1j2Xij1q7BO1aguIP4d6LdfQhLbTRu+vaQf\niVVOIDaQ1bBkHg4wlCKF\n=2Ymi\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 5f58eb53efcdb2ef18cb81cf0aa00aef2d2f4ba2\nparent 96ff4cbe29535e7c160acadc636b136afd875026\nauthor Rahul Nagaraju <67006642+RahulBenaka@users.noreply.github.com> 1793874199 +0530\ncommitter GitHub <noreply@github.com> 1793874199 +0530\n\n[RFmx][EVDO] Adding support for EVDO Personality in gRPC (#1300)\n\n### What does this Pull Request accomplish?\nAdds the metadata changes required to support EVDO personality\n\n### Why should this Pull Request be merged?\n\nAdding this as a part of WI: [Feature\n3923292](https://dev.azure.com/ni/DevCentral/_workitems/edit/3923292):\nAdd grpc-device support for RFmx EVDO\n\nAlso for a new personlity, needed to update the github runner (grpc-bot)\nwith feed locations.\nPR Link:\nhttps://dev.azure.com/ni/DevCentral/_git/ni-central/pullrequest/1482161\n\nAdding a new github skill for preparing the changes for adding a new\npersonality in rfmx.\nAdding a new github skill to fasten the build process and generating the\ngrpc server exe in local machine.\n\n### What testing has been done?\n\nCI + Ran the scrapigen tool and verified the changes\n\n---------\n\nCo-authored-by: rnagaraj <rahul.nagaraju@ni.com>",
+        "verified_at": "2026-11-05T10:23:19Z"
+      }
+    },
+    "url": "https://api.github.com/repos/ni/grpc-device/commits/ec68a1c81d10823dd1bdb70e4d72a224ad74a90d",
+    "html_url": "https://github.com/ni/grpc-device/commit/ec68a1c81d10823dd1bdb70e4d72a224ad74a90d",
+    "comments_url": "https://api.github.com/repos/ni/grpc-device/commits/ec68a1c81d10823dd1bdb70e4d72a224ad74a90d/comments",
+    "author": {
+      "login": "RahulBenaka",
+      "id": 67006642,
+      "node_id": "MDQ6VXNlcjY3MDA2NjQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/67006642?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/RahulBenaka",
+      "html_url": "https://github.com/RahulBenaka",
+      "followers_url": "https://api.github.com/users/RahulBenaka/followers",
+      "following_url": "https://api.github.com/users/RahulBenaka/following{/other_user}",
+      "gists_url": "https://api.github.com/users/RahulBenaka/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/RahulBenaka/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/RahulBenaka/subscriptions",
+      "organizations_url": "https://api.github.com/users/RahulBenaka/orgs",
+      "repos_url": "https://api.github.com/users/RahulBenaka/repos",
+      "events_url": "https://api.github.com/users/RahulBenaka/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/RahulBenaka/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "96ff4cbe29535e7c160acadc636b136afd875026",
+        "url": "https://api.github.com/repos/ni/grpc-device/commits/96ff4cbe29535e7c160acadc636b136afd875026",
+        "html_url": "https://github.com/ni/grpc-device/commit/96ff4cbe29535e7c160acadc636b136afd875026"
+      }
+    ]
+  },
+  "_links": {
+    "self": "https://api.github.com/repos/ni/grpc-device/branches/main",
+    "html": "https://github.com/ni/grpc-device/tree/main"
+  },
+  "protected": true,
+  "protection": {
+    "enabled": true,
+    "required_status_checks": {
+      "enforcement_level": "non_admins",
+      "contexts": [
+        "Run CI / build_desktop / Ubuntu Build",
+        "Run CI / build_desktop / Windows Build",
+        "Run CI / validate_python / Validate Python Code",
+        "Run CI / create_client_artifacts / Linux Artifacts",
+        "Run CI / create_client_artifacts / Windows Artifacts",
+        "Run CI / build_nilrt / NILRT Cross Compile"
+      ],
+      "checks": [
+        {
+          "context": "Run CI / build_desktop / Ubuntu Build",
+          "app_id": 15368
+        },
+        {
+          "context": "Run CI / build_desktop / Windows Build",
+          "app_id": 15368
+        },
+        {
+          "context": "Run CI / validate_python / Validate Python Code",
+          "app_id": 15368
+        },
+        {
+          "context": "Run CI / create_client_artifacts / Linux Artifacts",
+          "app_id": 15368
+        },
+        {
+          "context": "Run CI / create_client_artifacts / Windows Artifacts",
+          "app_id": 15368
+        },
+        {
+          "context": "Run CI / build_nilrt / NILRT Cross Compile",
+          "app_id": 15368
+        }
+      ]
+    }
+  },
+  "protection_url": "https://api.github.com/repos/ni/grpc-device/branches/main/protection"
+}

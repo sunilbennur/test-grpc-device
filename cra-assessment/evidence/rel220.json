@@ -1,0 +1,131 @@
+{
+  "name": "releases/2.20",
+  "commit": {
+    "sha": "65f4e23238e38525963996eac4f51814226c551e",
+    "node_id": "C_kwDOE50dLtoAKDY1ZjRlMjMyMzhlMzg1MjU5NjM5OTZlYWM0ZjUxODE0MjI2YzU1MWU",
+    "commit": {
+      "author": {
+        "name": "etm-mboehme",
+        "email": "maxx.boehme@emerson.com",
+        "date": "2026-09-25T17:56:12Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-09-25T17:56:12Z"
+      },
+      "message": "Update maxxboehme to etm-mboehme (#1294)\n\n### What does this Pull Request accomplish?\n\nI created an NI/Emerson Test & Measurement specific github account.\n\n### Why should this Pull Request be merged?\n\nUpdate from personal account.\n\n### What testing has been done?\n\nN/A\n\nCo-authored-by: Maxx Boehme <maxxboehme@gmail.com>",
+      "tree": {
+        "sha": "2a91b0d706d0b587aa1b913146b3165f12ff9ed7",
+        "url": "https://api.github.com/repos/ni/grpc-device/git/trees/2a91b0d706d0b587aa1b913146b3165f12ff9ed7"
+      },
+      "url": "https://api.github.com/repos/ni/grpc-device/git/commits/65f4e23238e38525963996eac4f51814226c551e",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqtrW8CRC1aQ7uu5UhlAAAMFgQACb3ESwnDjUifgEx2OR28Gwb\nodVpUYMlEBZMRx0hOFafabYwYjM9feJTVOTOeZJCJcIIeZkxgDArJCgjt5c8AeGp\ngzqQq9+vKCgot6D4mtp6VCnFlaUFcdwhdFEsbUyiz4iNJ/SKsjQkAe500S7Gtwp+\nvjGFKPDCnifrek608/i92TumssjMIPCJB6eBbafjCf7BV0SOU1zBmOTtNW50JHd0\nI1qAUqcW3Bbg+lM0A1SsjqSXPmPHcRKHXimRaJH98fcmr4qtEqfZgqd4BTxIIJn7\n8TWhtQEld09cuO7MKsE+5E1z1WHniuNOgNE3vVdtDd5ZTcl+6KnqgxpR1yYvJ/TH\n340KI77V817xwPJOyc1b4ETmsJo82lVpkk8p91l5QdGWzWgemUYZd6N3pQgByQvt\nYfVHZNlW5EbKPHGrMknQE6wgED0zKjzA+SM088jW3BM1ehdBCvc2HkJW2T0yl5U8\nEQJsW0CsITAMZZB/Sa1CEfLgHOJm2yXnS5x6HNyCZhLD/8DREdfWfAwWRkSF2r76\nzfH9Lol5VELTPGuXJVu2VunCxvMGhr/M1uZG4sKR1a9nzgENVpAGgpwn/QW5lAcQ\nJzYPjjEy78MoTaypSJX7Sqhcdq3CPSfHjA/RGQVJMcQC+KFkV/oGyGbQoJSVtgXT\nnRTqoYSVYY+e5DTYDqqf\n=lxxl\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 2a91b0d706d0b587aa1b913146b3165f12ff9ed7\nparent a60315c8a07a4b58fc525eb6de81eef23e005eb1\nauthor etm-mboehme <maxx.boehme@emerson.com> 1790358972 -0500\ncommitter GitHub <noreply@github.com> 1790358972 -0500\n\nUpdate maxxboehme to etm-mboehme (#1294)\n\n### What does this Pull Request accomplish?\n\nI created an NI/Emerson Test & Measurement specific github account.\n\n### Why should this Pull Request be merged?\n\nUpdate from personal account.\n\n### What testing has been done?\n\nN/A\n\nCo-authored-by: Maxx Boehme <maxxboehme@gmail.com>",
+        "verified_at": "2026-09-25T17:56:12Z"
+      }
+    },
+    "url": "https://api.github.com/repos/ni/grpc-device/commits/65f4e23238e38525963996eac4f51814226c551e",
+    "html_url": "https://github.com/ni/grpc-device/commit/65f4e23238e38525963996eac4f51814226c551e",
+    "comments_url": "https://api.github.com/repos/ni/grpc-device/commits/65f4e23238e38525963996eac4f51814226c551e/comments",
+    "author": {
+      "login": "etm-mboehme",
+      "id": 316339040,
+      "node_id": "U_kgDOEtrzYA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/316339040?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/etm-mboehme",
+      "html_url": "https://github.com/etm-mboehme",
+      "followers_url": "https://api.github.com/users/etm-mboehme/followers",
+      "following_url": "https://api.github.com/users/etm-mboehme/following{/other_user}",
+      "gists_url": "https://api.github.com/users/etm-mboehme/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/etm-mboehme/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/etm-mboehme/subscriptions",
+      "organizations_url": "https://api.github.com/users/etm-mboehme/orgs",
+      "repos_url": "https://api.github.com/users/etm-mboehme/repos",
+      "events_url": "https://api.github.com/users/etm-mboehme/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/etm-mboehme/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a60315c8a07a4b58fc525eb6de81eef23e005eb1",
+        "url": "https://api.github.com/repos/ni/grpc-device/commits/a60315c8a07a4b58fc525eb6de81eef23e005eb1",
+        "html_url": "https://github.com/ni/grpc-device/commit/a60315c8a07a4b58fc525eb6de81eef23e005eb1"
+      }
+    ]
+  },
+  "_links": {
+    "self": "https://api.github.com/repos/ni/grpc-device/branches/releases/2.20",
+    "html": "https://github.com/ni/grpc-device/tree/releases/2.20"
+  },
+  "protected": true,
+  "protection": {
+    "enabled": true,
+    "required_status_checks": {
+      "enforcement_level": "everyone",
+      "contexts": [
+        "Run CI / create_client_artifacts / Linux Artifacts",
+        "Run CI / create_client_artifacts / Windows Artifacts",
+        "Run CI / build_desktop / Windows Build",
+        "Run CI / build_desktop / Ubuntu Build",
+        "Run CI / validate_python / Validate Python Code",
+        "Run CI / build_nilrt / NILRT Cross Compile"
+      ],
+      "checks": [
+        {
+          "context": "Run CI / create_client_artifacts / Linux Artifacts",
+          "app_id": 15368
+        },
+        {
+          "context": "Run CI / create_client_artifacts / Windows Artifacts",
+          "app_id": 15368
+        },
+        {
+          "context": "Run CI / build_desktop / Windows Build",
+          "app_id": 15368
+        },
+        {
+          "context": "Run CI / build_desktop / Ubuntu Build",
+          "app_id": 15368
+        },
+        {
+          "context": "Run CI / validate_python / Validate Python Code",
+          "app_id": 15368
+        },
+        {
+          "context": "Run CI / build_nilrt / NILRT Cross Compile",
+          "app_id": 15368
+        }
+      ]
+    }
+  },
+  "protection_url": "https://api.github.com/repos/ni/grpc-device/branches/releases/2.20/protection"
+}

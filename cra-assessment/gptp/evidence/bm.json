@@ -1,0 +1,108 @@
+{
+  "name": "master",
+  "commit": {
+    "sha": "228d85f5802023f8547376ea1dc36ef0307901fa",
+    "node_id": "C_kwDOPdB6J9oAKDIyOGQ4NWY1ODAyMDIzZjg1NDczNzZlYTFkYzM2ZWYwMzA3OTAxZmE",
+    "commit": {
+      "author": {
+        "name": "waichun-NI",
+        "email": "165644096+waichun-NI@users.noreply.github.com",
+        "date": "2026-11-19T02:03:29Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-19T02:03:29Z"
+      },
+      "message": "Merge pull request #1 from ni/users/waiang/add-codeowner-gptp\n\nAdd CODEOWNERS for ni/gptp",
+      "tree": {
+        "sha": "bf424e4d972a2deaddfd303cacf0b96b824f1b1e",
+        "url": "https://api.github.com/repos/ni/gptp/git/trees/bf424e4d972a2deaddfd303cacf0b96b824f1b1e"
+      },
+      "url": "https://api.github.com/repos/ni/gptp/git/commits/228d85f5802023f8547376ea1dc36ef0307901fa",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJq/ljxCRC1aQ7uu5UhlAAAnQ0QAJS0MAjILAoqO45jtZn8MtU3\n6BUrnBKkygvlgehXjmyz6rCL8AK4/id+VRuKb7alPFa2DipNuG11iyZVh5KxLM/y\nMGhsRxzTtwK4a7SLK9CuObMfzm2HeHvbb4VXObAgUV5nW6d0kMvacHs9OEWGbqyc\nWpG91MaHcXlsAk2EvJhWavIsLV6kub1pUGTjmRaxT33P5uacW4aPL12cPJzi9QGo\nDIz2aCXIMcqkDi2z8z4zqw9l11G8AeSrgvRBUwtkez93M6A9JGAt1OKxvH+vP4Oj\nwfJAhVMle7tiG8EY0Ncic0/aW4tUjRtTwEIBzUhdg1E+ogiiTpJIkmzPHfmu43dZ\n4kzW41MghVo50s+mED7eIYhkQe4N9BycUtU+InmQAuWrR1cYUQTxeP4DYMQ2Ru4q\nq6DOFpSFGbbuW98rEUPf2PbXOwHRG1GxB7p/QZO8jd78mX7GAjGjHRwaPp/INw85\nU5hqnrgylj6IqupPo9qXDI0BWMYjO3FXEZDW5bSoMg2ce1WbDRoXZt//Losuy/zl\nDWkiCyvIZx9kleGrFqmi4PVPCxh+/PrCRrZ4eb6aHJp5IHLtaU+G7qh4RuXkSsXO\nR2nDiZIA4CUMWKqupv+LJypYGUMb2AyMaV2p7mjqjBMEv4pwipe6HGdhTxhCXuzr\nO1VaCtw0vE1v3ikrpDPP\n=8ruM\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree bf424e4d972a2deaddfd303cacf0b96b824f1b1e\nparent d5ddcc0e9c2ae4e8d534af4c3a3bf28f7d489191\nparent cd808c02b18eab6932443118cf50be4a3706fae1\nauthor waichun-NI <165644096+waichun-NI@users.noreply.github.com> 1795053809 +0800\ncommitter GitHub <noreply@github.com> 1795053809 +0800\n\nMerge pull request #1 from ni/users/waiang/add-codeowner-gptp\n\nAdd CODEOWNERS for ni/gptp",
+        "verified_at": "2026-11-19T02:03:29Z"
+      }
+    },
+    "url": "https://api.github.com/repos/ni/gptp/commits/228d85f5802023f8547376ea1dc36ef0307901fa",
+    "html_url": "https://github.com/ni/gptp/commit/228d85f5802023f8547376ea1dc36ef0307901fa",
+    "comments_url": "https://api.github.com/repos/ni/gptp/commits/228d85f5802023f8547376ea1dc36ef0307901fa/comments",
+    "author": {
+      "login": "waichun-NI",
+      "id": 165644096,
+      "node_id": "U_kgDOCd-HQA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/165644096?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/waichun-NI",
+      "html_url": "https://github.com/waichun-NI",
+      "followers_url": "https://api.github.com/users/waichun-NI/followers",
+      "following_url": "https://api.github.com/users/waichun-NI/following{/other_user}",
+      "gists_url": "https://api.github.com/users/waichun-NI/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/waichun-NI/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/waichun-NI/subscriptions",
+      "organizations_url": "https://api.github.com/users/waichun-NI/orgs",
+      "repos_url": "https://api.github.com/users/waichun-NI/repos",
+      "events_url": "https://api.github.com/users/waichun-NI/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/waichun-NI/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "d5ddcc0e9c2ae4e8d534af4c3a3bf28f7d489191",
+        "url": "https://api.github.com/repos/ni/gptp/commits/d5ddcc0e9c2ae4e8d534af4c3a3bf28f7d489191",
+        "html_url": "https://github.com/ni/gptp/commit/d5ddcc0e9c2ae4e8d534af4c3a3bf28f7d489191"
+      },
+      {
+        "sha": "cd808c02b18eab6932443118cf50be4a3706fae1",
+        "url": "https://api.github.com/repos/ni/gptp/commits/cd808c02b18eab6932443118cf50be4a3706fae1",
+        "html_url": "https://github.com/ni/gptp/commit/cd808c02b18eab6932443118cf50be4a3706fae1"
+      }
+    ]
+  },
+  "_links": {
+    "self": "https://api.github.com/repos/ni/gptp/branches/master",
+    "html": "https://github.com/ni/gptp/tree/master"
+  },
+  "protected": false,
+  "protection": {
+    "enabled": false,
+    "required_status_checks": {
+      "enforcement_level": "off",
+      "contexts": [
+
+      ],
+      "checks": [
+
+      ]
+    }
+  },
+  "protection_url": "https://api.github.com/repos/ni/gptp/branches/master/protection"
+}

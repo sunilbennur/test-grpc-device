@@ -1,0 +1,29 @@
+{
+  "total_count": 2,
+  "workflows": [
+    {
+      "id": 423314378,
+      "node_id": "W_kwDOPdB6J84ZO0PK",
+      "name": "Copilot",
+      "path": "dynamic/agents/copilot-pull-request-reviewer",
+      "state": "active",
+      "created_at": "2026-11-19T02:01:01.000Z",
+      "updated_at": "2026-11-19T02:01:01.000Z",
+      "url": "https://api.github.com/repos/ni/gptp/actions/workflows/423314378",
+      "html_url": "https://github.com/ni/gptp/actions/workflows/agents/copilot-pull-request-reviewer",
+      "badge_url": "https://github.com/ni/gptp/actions/workflows/agents/copilot-pull-request-reviewer/badge.svg"
+    },
+    {
+      "id": 417752007,
+      "node_id": "W_kwDOPdB6J84Y5mPH",
+      "name": "CodeQL",
+      "path": "dynamic/github-code-scanning/codeql",
+      "state": "active",
+      "created_at": "2026-11-13T21:18:33.000Z",
+      "updated_at": "2026-11-13T21:18:33.000Z",
+      "url": "https://api.github.com/repos/ni/gptp/actions/workflows/417752007",
+      "html_url": "https://github.com/ni/gptp/actions/workflows/github-code-scanning/codeql",
+      "badge_url": "https://github.com/ni/gptp/actions/workflows/github-code-scanning/codeql/badge.svg"
+    }
+  ]
+}

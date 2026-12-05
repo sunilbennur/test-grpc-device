@@ -1,0 +1,26 @@
+[
+  {
+    "name": "25.8",
+    "commit": {
+      "sha": "4ae5116549bdf47324720554f2381dbcf970ec99",
+      "url": "https://api.github.com/repos/ni/gptp/commits/4ae5116549bdf47324720554f2381dbcf970ec99"
+    },
+    "protected": false
+  },
+  {
+    "name": "master",
+    "commit": {
+      "sha": "228d85f5802023f8547376ea1dc36ef0307901fa",
+      "url": "https://api.github.com/repos/ni/gptp/commits/228d85f5802023f8547376ea1dc36ef0307901fa"
+    },
+    "protected": false
+  },
+  {
+    "name": "users/waiang/add-codeowner-gptp",
+    "commit": {
+      "sha": "cd808c02b18eab6932443118cf50be4a3706fae1",
+      "url": "https://api.github.com/repos/ni/gptp/commits/cd808c02b18eab6932443118cf50be4a3706fae1"
+    },
+    "protected": false
+  }
+]

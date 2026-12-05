@@ -1,0 +1,95 @@
+name: Trigger AzDO CIs
+
+on:
+  workflow_run:
+    workflows: [CI]
+    types:
+      - completed
+    branches:
+      - main
+      - 'releases/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  trigger_azdo_ci:
+    name: Trigger Main CI
+    # Accept only non-PR runs from this repository.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.event != 'pull_request' &&
+      github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: windows-latest
+    steps:
+    # Read the file through the API instead of checking out the commit: this
+    # workflow holds secrets, so it must not check out workflow_run code.
+    - name: Get version from CMakeLists.txt
+      id: version
+      if: ${{ github.repository == 'ni/grpc-device' }}
+      shell: pwsh
+      env:
+        GH_TOKEN: ${{ github.token }}
+        HEAD_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+      run: |
+        $cmake = (gh api -H 'Accept: application/vnd.github.raw+json' "repos/$env:GITHUB_REPOSITORY/contents/CMakeLists.txt?ref=$env:HEAD_SHA") -join "`n"
+        if ($LASTEXITCODE -ne 0) {
+          Write-Error 'Could not read CMakeLists.txt'
+          exit 1
+        }
+        if ($cmake -notmatch 'project\(ni_grpc_device_server[\s\S]*?VERSION\s+(\d+)\.(\d+)\.(\d+)') {
+          Write-Error 'Could not find project VERSION in CMakeLists.txt'
+          exit 1
+        }
+        "major=$($Matches[1])" >> $env:GITHUB_OUTPUT
+        "minor=$($Matches[2])" >> $env:GITHUB_OUTPUT
+        "update=$($Matches[3])" >> $env:GITHUB_OUTPUT
+        Write-Host "Version: $($Matches[1]).$($Matches[2]).$($Matches[3])"
+
+    - name: Trigger Main CI 
+      if: ${{ github.repository == 'ni/grpc-device' && github.event.workflow_run.head_branch == 'main' }}
+      shell: pwsh
+      env:
+        AZDO_TOKEN: ${{ secrets.AZDO_PIPELINE_TRIGGERS }}
+        VERSION_MAJOR: ${{ steps.version.outputs.major }}
+        VERSION_MINOR: ${{ steps.version.outputs.minor }}
+        VERSION_UPDATE: ${{ steps.version.outputs.update }}
+      run: |
+        $token = [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes(":$env:AZDO_TOKEN"))
+        $headers = @{ Authorization = "Basic $token"; 'Content-Type' = 'application/json' }
+        $defs = Invoke-RestMethod -Uri 'https://dev.azure.com/ni/DevCentral/_apis/build/definitions?name=ni-central-grpc_device&api-version=7.1' -Headers $headers
+        $parameters = @{
+          BRANCH = 'main'
+          EXPORT_NAME = 'ni-grpc-device'
+          PHASE = 'd'
+          VERSION_MAJOR = $env:VERSION_MAJOR
+          VERSION_MINOR = $env:VERSION_MINOR
+          VERSION_UPDATE = $env:VERSION_UPDATE
+        } | ConvertTo-Json -Compress
+        $body = @{ definition = @{ id = $defs.value[0].id }; parameters = $parameters } | ConvertTo-Json
+        Invoke-RestMethod -Method Post -Uri 'https://dev.azure.com/ni/DevCentral/_apis/build/builds?api-version=7.1' -Headers $headers -Body $body
+                                  
+    - name: Trigger Release CI 
+      if: ${{ github.repository == 'ni/grpc-device' && startsWith(github.event.workflow_run.head_branch, 'releases') }}
+      shell: pwsh
+      env:
+        AZDO_TOKEN: ${{ secrets.AZDO_PIPELINE_TRIGGERS }}
+        VERSION_MAJOR: ${{ steps.version.outputs.major }}
+        VERSION_MINOR: ${{ steps.version.outputs.minor }}
+        VERSION_UPDATE: ${{ steps.version.outputs.update }}
+      run: |
+        $token = [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes(":$env:AZDO_TOKEN"))
+        $headers = @{ Authorization = "Basic $token"; 'Content-Type' = 'application/json' }
+        $defs = Invoke-RestMethod -Uri 'https://dev.azure.com/ni/DevCentral/_apis/build/definitions?name=ni-central-grpc_device&api-version=7.1' -Headers $headers
+        $parameters = @{
+          BRANCH = 'releases'
+          EXPORT_NAME = 'ni-grpc-device'
+          PHASE = 'f'
+          RELEASE_BRANCH_OPTION = '--release-branch'
+          VERSION_MAJOR = $env:VERSION_MAJOR
+          VERSION_MINOR = $env:VERSION_MINOR
+          VERSION_UPDATE = $env:VERSION_UPDATE
+        } | ConvertTo-Json -Compress
+        $body = @{ definition = @{ id = $defs.value[0].id }; parameters = $parameters } | ConvertTo-Json
+        Invoke-RestMethod -Method Post -Uri 'https://dev.azure.com/ni/DevCentral/_apis/build/builds?api-version=7.1' -Headers $headers -Body $body

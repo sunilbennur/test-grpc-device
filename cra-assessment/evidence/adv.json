@@ -1,0 +1,849 @@
+[
+  {
+    "ghsa_id": "GHSA-j4qc-5v3f-rf87",
+    "cve_id": "CVE-2026-48141",
+    "url": "https://api.github.com/repos/ni/grpc-device/security-advisories/GHSA-j4qc-5v3f-rf87",
+    "html_url": "https://github.com/ni/grpc-device/security/advisories/GHSA-j4qc-5v3f-rf87",
+    "summary": " Memory leak in NI grpc-device BeginSidebandStream",
+    "description": "### Impact\r\nThere is a memory leak in NI grpc-device BeginSidebandStream that may result in denial of service due to memory exhaustion.\r\n\r\n### Patches\r\nUpgrade to 2.18.0 or later\r\n\r\n### References\r\nVisit https://ni.com/r/CVE-2026-48141 for full NI Security Advisory\r\n",
+    "severity": "medium",
+    "author": null,
+    "publisher": {
+      "login": "kyle-ni",
+      "id": 97638392,
+      "node_id": "U_kgDOBdHX-A",
+      "avatar_url": "https://avatars.githubusercontent.com/u/97638392?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kyle-ni",
+      "html_url": "https://github.com/kyle-ni",
+      "followers_url": "https://api.github.com/users/kyle-ni/followers",
+      "following_url": "https://api.github.com/users/kyle-ni/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kyle-ni/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kyle-ni/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kyle-ni/subscriptions",
+      "organizations_url": "https://api.github.com/users/kyle-ni/orgs",
+      "repos_url": "https://api.github.com/users/kyle-ni/repos",
+      "events_url": "https://api.github.com/users/kyle-ni/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kyle-ni/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "identifiers": [
+      {
+        "value": "GHSA-j4qc-5v3f-rf87",
+        "type": "GHSA"
+      },
+      {
+        "value": "CVE-2026-48141",
+        "type": "CVE"
+      }
+    ],
+    "state": "published",
+    "created_at": null,
+    "updated_at": "2026-06-19T13:33:23Z",
+    "published_at": "2026-06-19T13:33:23Z",
+    "closed_at": null,
+    "withdrawn_at": null,
+    "submission": null,
+    "vulnerabilities": [
+      {
+        "package": {
+          "ecosystem": "",
+          "name": "grpc-device"
+        },
+        "vulnerable_version_range": "<= 2.17.0",
+        "patched_versions": "2.18.0",
+        "vulnerable_functions": [
+
+        ]
+      }
+    ],
+    "cvss_severities": {
+      "cvss_v3": {
+        "vector_string": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+        "score": 5.3
+      },
+      "cvss_v4": {
+        "vector_string": null,
+        "score": null
+      }
+    },
+    "cwes": [
+      {
+        "cwe_id": "CWE-401",
+        "name": "Missing Release of Memory after Effective Lifetime"
+      }
+    ],
+    "cwe_ids": [
+      "CWE-401"
+    ],
+    "credits": [
+      {
+        "login": "Sebasteuo",
+        "type": "finder"
+      }
+    ],
+    "credits_detailed": [
+      {
+        "user": {
+          "login": "Sebasteuo",
+          "id": 37353257,
+          "node_id": "MDQ6VXNlcjM3MzUzMjU3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/37353257?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Sebasteuo",
+          "html_url": "https://github.com/Sebasteuo",
+          "followers_url": "https://api.github.com/users/Sebasteuo/followers",
+          "following_url": "https://api.github.com/users/Sebasteuo/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Sebasteuo/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Sebasteuo/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Sebasteuo/subscriptions",
+          "organizations_url": "https://api.github.com/users/Sebasteuo/orgs",
+          "repos_url": "https://api.github.com/users/Sebasteuo/repos",
+          "events_url": "https://api.github.com/users/Sebasteuo/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Sebasteuo/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "type": "finder",
+        "state": "accepted"
+      }
+    ],
+    "collaborating_users": null,
+    "collaborating_teams": null,
+    "private_fork": null,
+    "comments": 0,
+    "cvss": {
+      "vector_string": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "score": 5.3
+    }
+  },
+  {
+    "ghsa_id": "GHSA-fhhw-37q8-6562",
+    "cve_id": "CVE-2026-9142",
+    "url": "https://api.github.com/repos/ni/grpc-device/security-advisories/GHSA-fhhw-37q8-6562",
+    "html_url": "https://github.com/ni/grpc-device/security/advisories/GHSA-fhhw-37q8-6562",
+    "summary": "Insecure Default Credentials vulnerability in NI grpc-device when TLS configuration is not present",
+    "description": "### Impact\r\nThere is an insecure default credentials vulnerability in NI grpc-device when TLS configuration is not present and the server is bound beyond loopback.  This may allow an unauthenticated user access to the server on the local network.  \r\n\r\n### Patches\r\nUpgrade to 2.18.0 or later\r\n\r\n### References\r\nVisit https://ni.com/r/CVE-2026-9142 for the full NI Security Advisory\r\n",
+    "severity": "critical",
+    "author": null,
+    "publisher": {
+      "login": "kyle-ni",
+      "id": 97638392,
+      "node_id": "U_kgDOBdHX-A",
+      "avatar_url": "https://avatars.githubusercontent.com/u/97638392?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kyle-ni",
+      "html_url": "https://github.com/kyle-ni",
+      "followers_url": "https://api.github.com/users/kyle-ni/followers",
+      "following_url": "https://api.github.com/users/kyle-ni/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kyle-ni/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kyle-ni/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kyle-ni/subscriptions",
+      "organizations_url": "https://api.github.com/users/kyle-ni/orgs",
+      "repos_url": "https://api.github.com/users/kyle-ni/repos",
+      "events_url": "https://api.github.com/users/kyle-ni/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kyle-ni/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "identifiers": [
+      {
+        "value": "GHSA-fhhw-37q8-6562",
+        "type": "GHSA"
+      },
+      {
+        "value": "CVE-2026-9142",
+        "type": "CVE"
+      }
+    ],
+    "state": "published",
+    "created_at": null,
+    "updated_at": "2026-06-19T13:38:39Z",
+    "published_at": "2026-06-19T13:38:39Z",
+    "closed_at": null,
+    "withdrawn_at": null,
+    "submission": null,
+    "vulnerabilities": [
+      {
+        "package": {
+          "ecosystem": "",
+          "name": "grpc-device"
+        },
+        "vulnerable_version_range": "<= 2.17.0",
+        "patched_versions": "2.18.0",
+        "vulnerable_functions": [
+
+        ]
+      }
+    ],
+    "cvss_severities": {
+      "cvss_v3": {
+        "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+        "score": 9.1
+      },
+      "cvss_v4": {
+        "vector_string": null,
+        "score": null
+      }
+    },
+    "cwes": [
+      {
+        "cwe_id": "CWE-306",
+        "name": "Missing Authentication for Critical Functionality"
+      }
+    ],
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "credits": [
+      {
+        "login": "Sebasteuo",
+        "type": "finder"
+      }
+    ],
+    "credits_detailed": [
+      {
+        "user": {
+          "login": "Sebasteuo",
+          "id": 37353257,
+          "node_id": "MDQ6VXNlcjM3MzUzMjU3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/37353257?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Sebasteuo",
+          "html_url": "https://github.com/Sebasteuo",
+          "followers_url": "https://api.github.com/users/Sebasteuo/followers",
+          "following_url": "https://api.github.com/users/Sebasteuo/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Sebasteuo/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Sebasteuo/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Sebasteuo/subscriptions",
+          "organizations_url": "https://api.github.com/users/Sebasteuo/orgs",
+          "repos_url": "https://api.github.com/users/Sebasteuo/repos",
+          "events_url": "https://api.github.com/users/Sebasteuo/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Sebasteuo/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "type": "finder",
+        "state": "accepted"
+      }
+    ],
+    "collaborating_users": null,
+    "collaborating_teams": null,
+    "private_fork": null,
+    "comments": 0,
+    "cvss": {
+      "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "score": 9.1
+    }
+  },
+  {
+    "ghsa_id": "GHSA-prfr-q8h3-mqxv",
+    "cve_id": "CVE-2026-48140",
+    "url": "https://api.github.com/repos/ni/grpc-device/security-advisories/GHSA-prfr-q8h3-mqxv",
+    "html_url": "https://github.com/ni/grpc-device/security/advisories/GHSA-prfr-q8h3-mqxv",
+    "summary": "Unchecked enum cast vulnerability in NI grpc-device in BeginSidebandStream",
+    "description": "### Impact\r\nThere is an unchecked enum cast vulnerability in NI grpc-device BeginSidebandStream that may allow an attacker to trigger invalid enum states and undefined behavior, potentially resulting in a denial of service. Successful exploitation requires an attacker to supply a specially crafted message containing an out-of-range value. \r\n\r\n### Patches\r\nUpgrade to 2.18.0 or later\r\n\r\n### References\r\nVisit https://ni.com/r/CVE-2026-48140 for full NI Security Advisory\r\n\r\n",
+    "severity": "medium",
+    "author": null,
+    "publisher": {
+      "login": "kyle-ni",
+      "id": 97638392,
+      "node_id": "U_kgDOBdHX-A",
+      "avatar_url": "https://avatars.githubusercontent.com/u/97638392?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kyle-ni",
+      "html_url": "https://github.com/kyle-ni",
+      "followers_url": "https://api.github.com/users/kyle-ni/followers",
+      "following_url": "https://api.github.com/users/kyle-ni/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kyle-ni/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kyle-ni/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kyle-ni/subscriptions",
+      "organizations_url": "https://api.github.com/users/kyle-ni/orgs",
+      "repos_url": "https://api.github.com/users/kyle-ni/repos",
+      "events_url": "https://api.github.com/users/kyle-ni/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kyle-ni/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "identifiers": [
+      {
+        "value": "GHSA-prfr-q8h3-mqxv",
+        "type": "GHSA"
+      },
+      {
+        "value": "CVE-2026-48140",
+        "type": "CVE"
+      }
+    ],
+    "state": "published",
+    "created_at": null,
+    "updated_at": "2026-06-19T13:30:03Z",
+    "published_at": "2026-06-19T13:30:03Z",
+    "closed_at": null,
+    "withdrawn_at": null,
+    "submission": null,
+    "vulnerabilities": [
+      {
+        "package": {
+          "ecosystem": "",
+          "name": "grpc-device"
+        },
+        "vulnerable_version_range": "<= 2.17.0",
+        "patched_versions": "2.18.0",
+        "vulnerable_functions": [
+
+        ]
+      }
+    ],
+    "cvss_severities": {
+      "cvss_v3": {
+        "vector_string": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+        "score": 6.5
+      },
+      "cvss_v4": {
+        "vector_string": null,
+        "score": null
+      }
+    },
+    "cwes": [
+      {
+        "cwe_id": "CWE-704",
+        "name": "Incorrect Type Conversion or Cast"
+      }
+    ],
+    "cwe_ids": [
+      "CWE-704"
+    ],
+    "credits": [
+      {
+        "login": "Sebasteuo",
+        "type": "finder"
+      }
+    ],
+    "credits_detailed": [
+      {
+        "user": {
+          "login": "Sebasteuo",
+          "id": 37353257,
+          "node_id": "MDQ6VXNlcjM3MzUzMjU3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/37353257?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Sebasteuo",
+          "html_url": "https://github.com/Sebasteuo",
+          "followers_url": "https://api.github.com/users/Sebasteuo/followers",
+          "following_url": "https://api.github.com/users/Sebasteuo/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Sebasteuo/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Sebasteuo/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Sebasteuo/subscriptions",
+          "organizations_url": "https://api.github.com/users/Sebasteuo/orgs",
+          "repos_url": "https://api.github.com/users/Sebasteuo/repos",
+          "events_url": "https://api.github.com/users/Sebasteuo/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Sebasteuo/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "type": "finder",
+        "state": "accepted"
+      }
+    ],
+    "collaborating_users": null,
+    "collaborating_teams": null,
+    "private_fork": null,
+    "comments": 0,
+    "cvss": {
+      "vector_string": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "score": 6.5
+    }
+  },
+  {
+    "ghsa_id": "GHSA-rhh6-fvjv-8m84",
+    "cve_id": "CVE-2026-9143",
+    "url": "https://api.github.com/repos/ni/grpc-device/security-advisories/GHSA-rhh6-fvjv-8m84",
+    "html_url": "https://github.com/ni/grpc-device/security/advisories/GHSA-rhh6-fvjv-8m84",
+    "summary": "Incorrect Conversion between Numeric Types in NI grpc-device due to missing range checks in CodeGen",
+    "description": "### Impact\r\nThere is an incorrect conversion between numeric types vulnerability in NI grpc-device due to missing range checks in \r\nCodeGen.  This may silently discard high bits if a size value exceeded the target type's range. \r\n\r\n### Patches\r\nUpgrade to 2.18.0 or later\r\n\r\n### References\r\nVisit https://ni.com/r/CVE-2026-9143 for the full NI Security Advisory",
+    "severity": "low",
+    "author": null,
+    "publisher": {
+      "login": "kyle-ni",
+      "id": 97638392,
+      "node_id": "U_kgDOBdHX-A",
+      "avatar_url": "https://avatars.githubusercontent.com/u/97638392?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kyle-ni",
+      "html_url": "https://github.com/kyle-ni",
+      "followers_url": "https://api.github.com/users/kyle-ni/followers",
+      "following_url": "https://api.github.com/users/kyle-ni/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kyle-ni/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kyle-ni/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kyle-ni/subscriptions",
+      "organizations_url": "https://api.github.com/users/kyle-ni/orgs",
+      "repos_url": "https://api.github.com/users/kyle-ni/repos",
+      "events_url": "https://api.github.com/users/kyle-ni/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kyle-ni/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "identifiers": [
+      {
+        "value": "GHSA-rhh6-fvjv-8m84",
+        "type": "GHSA"
+      },
+      {
+        "value": "CVE-2026-9143",
+        "type": "CVE"
+      }
+    ],
+    "state": "published",
+    "created_at": null,
+    "updated_at": "2026-06-19T13:26:51Z",
+    "published_at": "2026-06-19T13:26:51Z",
+    "closed_at": null,
+    "withdrawn_at": null,
+    "submission": null,
+    "vulnerabilities": [
+      {
+        "package": {
+          "ecosystem": "",
+          "name": "grpc-device"
+        },
+        "vulnerable_version_range": "<= 2.17.0",
+        "patched_versions": "2.18.0",
+        "vulnerable_functions": [
+
+        ]
+      }
+    ],
+    "cvss_severities": {
+      "cvss_v3": {
+        "vector_string": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+        "score": 3.7
+      },
+      "cvss_v4": {
+        "vector_string": null,
+        "score": null
+      }
+    },
+    "cwes": [
+      {
+        "cwe_id": "CWE-681",
+        "name": "Incorrect Conversion between Numeric Types"
+      }
+    ],
+    "cwe_ids": [
+      "CWE-681"
+    ],
+    "credits": [
+      {
+        "login": "Sebasteuo",
+        "type": "finder"
+      }
+    ],
+    "credits_detailed": [
+      {
+        "user": {
+          "login": "Sebasteuo",
+          "id": 37353257,
+          "node_id": "MDQ6VXNlcjM3MzUzMjU3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/37353257?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Sebasteuo",
+          "html_url": "https://github.com/Sebasteuo",
+          "followers_url": "https://api.github.com/users/Sebasteuo/followers",
+          "following_url": "https://api.github.com/users/Sebasteuo/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Sebasteuo/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Sebasteuo/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Sebasteuo/subscriptions",
+          "organizations_url": "https://api.github.com/users/Sebasteuo/orgs",
+          "repos_url": "https://api.github.com/users/Sebasteuo/repos",
+          "events_url": "https://api.github.com/users/Sebasteuo/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Sebasteuo/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "type": "finder",
+        "state": "accepted"
+      }
+    ],
+    "collaborating_users": null,
+    "collaborating_teams": null,
+    "private_fork": null,
+    "comments": 0,
+    "cvss": {
+      "vector_string": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "score": 3.7
+    }
+  },
+  {
+    "ghsa_id": "GHSA-7vg9-5c74-289x",
+    "cve_id": "CVE-2026-48139",
+    "url": "https://api.github.com/repos/ni/grpc-device/security-advisories/GHSA-7vg9-5c74-289x",
+    "html_url": "https://github.com/ni/grpc-device/security/advisories/GHSA-7vg9-5c74-289x",
+    "summary": "NULL pointer dereference vulnerability in NI grpc-device data moniker service",
+    "description": "### Impact\r\nThere is a NULL pointer dereference vulnerability in NI grpc-device in the data moniker service that may allow an attacker to cause a denial of service by triggering a crash.  Successful exploitation requires an attacker to provide an unknown value to the data moniker service.\r\n\r\n### Patches\r\nUpgrade to 2.18.0 or later\r\n\r\n### References\r\nVisit https://ni.com/r/CVE-2026-48139 for full NI Security Advisory\r\n",
+    "severity": "high",
+    "author": null,
+    "publisher": {
+      "login": "kyle-ni",
+      "id": 97638392,
+      "node_id": "U_kgDOBdHX-A",
+      "avatar_url": "https://avatars.githubusercontent.com/u/97638392?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kyle-ni",
+      "html_url": "https://github.com/kyle-ni",
+      "followers_url": "https://api.github.com/users/kyle-ni/followers",
+      "following_url": "https://api.github.com/users/kyle-ni/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kyle-ni/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kyle-ni/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kyle-ni/subscriptions",
+      "organizations_url": "https://api.github.com/users/kyle-ni/orgs",
+      "repos_url": "https://api.github.com/users/kyle-ni/repos",
+      "events_url": "https://api.github.com/users/kyle-ni/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kyle-ni/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "identifiers": [
+      {
+        "value": "GHSA-7vg9-5c74-289x",
+        "type": "GHSA"
+      },
+      {
+        "value": "CVE-2026-48139",
+        "type": "CVE"
+      }
+    ],
+    "state": "published",
+    "created_at": null,
+    "updated_at": "2026-06-19T13:20:47Z",
+    "published_at": "2026-06-19T13:20:47Z",
+    "closed_at": null,
+    "withdrawn_at": null,
+    "submission": null,
+    "vulnerabilities": [
+      {
+        "package": {
+          "ecosystem": "",
+          "name": "grpc-device"
+        },
+        "vulnerable_version_range": "<= 2.17.0",
+        "patched_versions": "2.18.0",
+        "vulnerable_functions": [
+
+        ]
+      }
+    ],
+    "cvss_severities": {
+      "cvss_v3": {
+        "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "score": 7.5
+      },
+      "cvss_v4": {
+        "vector_string": null,
+        "score": null
+      }
+    },
+    "cwes": [
+      {
+        "cwe_id": "CWE-476",
+        "name": "NULL Pointer Dereference"
+      }
+    ],
+    "cwe_ids": [
+      "CWE-476"
+    ],
+    "credits": [
+      {
+        "login": "Sebasteuo",
+        "type": "finder"
+      }
+    ],
+    "credits_detailed": [
+      {
+        "user": {
+          "login": "Sebasteuo",
+          "id": 37353257,
+          "node_id": "MDQ6VXNlcjM3MzUzMjU3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/37353257?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Sebasteuo",
+          "html_url": "https://github.com/Sebasteuo",
+          "followers_url": "https://api.github.com/users/Sebasteuo/followers",
+          "following_url": "https://api.github.com/users/Sebasteuo/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Sebasteuo/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Sebasteuo/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Sebasteuo/subscriptions",
+          "organizations_url": "https://api.github.com/users/Sebasteuo/orgs",
+          "repos_url": "https://api.github.com/users/Sebasteuo/repos",
+          "events_url": "https://api.github.com/users/Sebasteuo/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Sebasteuo/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "type": "finder",
+        "state": "accepted"
+      }
+    ],
+    "collaborating_users": null,
+    "collaborating_teams": null,
+    "private_fork": null,
+    "comments": 0,
+    "cvss": {
+      "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "score": 7.5
+    }
+  },
+  {
+    "ghsa_id": "GHSA-8rjh-429j-f6gw",
+    "cve_id": "CVE-2026-48138",
+    "url": "https://api.github.com/repos/ni/grpc-device/security-advisories/GHSA-8rjh-429j-f6gw",
+    "html_url": "https://github.com/ni/grpc-device/security/advisories/GHSA-8rjh-429j-f6gw",
+    "summary": "Out-of-bounds read vulnerability in the NI grpc-device streaming API",
+    "description": "### Impact\r\nThere is an out-of-bounds read vulnerability in the NI grpc-device streaming API due to a missing bounds check that may result in a denial of service. Successful exploitation requires an attacker to supply a specially crafted write request. \r\n\r\n### Patches\r\nUpgrade to 2.18.0 or later\r\n\r\n### References\r\nVisit https://ni.com/r/CVE-2026-48138 for full NI Security Advisory\r\n",
+    "severity": "high",
+    "author": null,
+    "publisher": {
+      "login": "kyle-ni",
+      "id": 97638392,
+      "node_id": "U_kgDOBdHX-A",
+      "avatar_url": "https://avatars.githubusercontent.com/u/97638392?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kyle-ni",
+      "html_url": "https://github.com/kyle-ni",
+      "followers_url": "https://api.github.com/users/kyle-ni/followers",
+      "following_url": "https://api.github.com/users/kyle-ni/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kyle-ni/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kyle-ni/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kyle-ni/subscriptions",
+      "organizations_url": "https://api.github.com/users/kyle-ni/orgs",
+      "repos_url": "https://api.github.com/users/kyle-ni/repos",
+      "events_url": "https://api.github.com/users/kyle-ni/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kyle-ni/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "identifiers": [
+      {
+        "value": "GHSA-8rjh-429j-f6gw",
+        "type": "GHSA"
+      },
+      {
+        "value": "CVE-2026-48138",
+        "type": "CVE"
+      }
+    ],
+    "state": "published",
+    "created_at": null,
+    "updated_at": "2026-06-19T13:08:57Z",
+    "published_at": "2026-06-19T13:08:57Z",
+    "closed_at": null,
+    "withdrawn_at": null,
+    "submission": null,
+    "vulnerabilities": [
+      {
+        "package": {
+          "ecosystem": "",
+          "name": "grpc-device"
+        },
+        "vulnerable_version_range": "<= 2.17.0",
+        "patched_versions": "2.18.0",
+        "vulnerable_functions": [
+
+        ]
+      }
+    ],
+    "cvss_severities": {
+      "cvss_v3": {
+        "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "score": 7.5
+      },
+      "cvss_v4": {
+        "vector_string": null,
+        "score": null
+      }
+    },
+    "cwes": [
+      {
+        "cwe_id": "CWE-125",
+        "name": "Out-of-bounds Read"
+      }
+    ],
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "credits": [
+      {
+        "login": "Sebasteuo",
+        "type": "finder"
+      }
+    ],
+    "credits_detailed": [
+      {
+        "user": {
+          "login": "Sebasteuo",
+          "id": 37353257,
+          "node_id": "MDQ6VXNlcjM3MzUzMjU3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/37353257?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Sebasteuo",
+          "html_url": "https://github.com/Sebasteuo",
+          "followers_url": "https://api.github.com/users/Sebasteuo/followers",
+          "following_url": "https://api.github.com/users/Sebasteuo/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Sebasteuo/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Sebasteuo/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Sebasteuo/subscriptions",
+          "organizations_url": "https://api.github.com/users/Sebasteuo/orgs",
+          "repos_url": "https://api.github.com/users/Sebasteuo/repos",
+          "events_url": "https://api.github.com/users/Sebasteuo/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Sebasteuo/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "type": "finder",
+        "state": "accepted"
+      }
+    ],
+    "collaborating_users": null,
+    "collaborating_teams": null,
+    "private_fork": null,
+    "comments": 0,
+    "cvss": {
+      "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "score": 7.5
+    }
+  },
+  {
+    "ghsa_id": "GHSA-ww59-ghm9-mm63",
+    "cve_id": "CVE-2026-48137",
+    "url": "https://api.github.com/repos/ni/grpc-device/security-advisories/GHSA-ww59-ghm9-mm63",
+    "html_url": "https://github.com/ni/grpc-device/security/advisories/GHSA-ww59-ghm9-mm63",
+    "summary": "Untrusted pointer dereference using monikers in NI grpc-device sideband streaming API",
+    "description": "### Impact\r\nThere is an untrusted pointer dereference vulnerability in the NI grpc-device sideband streaming API that may allow an attacker to cause an arbitrary memory dereference, potentially resulting in remote code execution.  Successful exploitation requires an attacker  to supply a specially crafted Moniker protobuf message. \r\n\r\n### Patches\r\nUpgrade to 2.18.0 or later\r\n\r\n### References\r\nVisit https://ni.com/r/CVE-2026-48137 for the full NI Security Advisory\r\n",
+    "severity": "critical",
+    "author": null,
+    "publisher": {
+      "login": "kyle-ni",
+      "id": 97638392,
+      "node_id": "U_kgDOBdHX-A",
+      "avatar_url": "https://avatars.githubusercontent.com/u/97638392?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/kyle-ni",
+      "html_url": "https://github.com/kyle-ni",
+      "followers_url": "https://api.github.com/users/kyle-ni/followers",
+      "following_url": "https://api.github.com/users/kyle-ni/following{/other_user}",
+      "gists_url": "https://api.github.com/users/kyle-ni/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/kyle-ni/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/kyle-ni/subscriptions",
+      "organizations_url": "https://api.github.com/users/kyle-ni/orgs",
+      "repos_url": "https://api.github.com/users/kyle-ni/repos",
+      "events_url": "https://api.github.com/users/kyle-ni/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/kyle-ni/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "identifiers": [
+      {
+        "value": "GHSA-ww59-ghm9-mm63",
+        "type": "GHSA"
+      },
+      {
+        "value": "CVE-2026-48137",
+        "type": "CVE"
+      }
+    ],
+    "state": "published",
+    "created_at": null,
+    "updated_at": "2026-06-19T13:03:45Z",
+    "published_at": "2026-06-19T13:03:45Z",
+    "closed_at": null,
+    "withdrawn_at": null,
+    "submission": null,
+    "vulnerabilities": [
+      {
+        "package": {
+          "ecosystem": "",
+          "name": "grpc-device"
+        },
+        "vulnerable_version_range": "<= 2.17.0",
+        "patched_versions": "2.18.0",
+        "vulnerable_functions": [
+
+        ]
+      }
+    ],
+    "cvss_severities": {
+      "cvss_v3": {
+        "vector_string": null,
+        "score": null
+      },
+      "cvss_v4": {
+        "vector_string": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+        "score": 9.3
+      }
+    },
+    "cwes": [
+      {
+        "cwe_id": "CWE-822",
+        "name": "Untrusted Pointer Dereference"
+      }
+    ],
+    "cwe_ids": [
+      "CWE-822"
+    ],
+    "credits": [
+      {
+        "login": "Sebasteuo",
+        "type": "finder"
+      }
+    ],
+    "credits_detailed": [
+      {
+        "user": {
+          "login": "Sebasteuo",
+          "id": 37353257,
+          "node_id": "MDQ6VXNlcjM3MzUzMjU3",
+          "avatar_url": "https://avatars.githubusercontent.com/u/37353257?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/Sebasteuo",
+          "html_url": "https://github.com/Sebasteuo",
+          "followers_url": "https://api.github.com/users/Sebasteuo/followers",
+          "following_url": "https://api.github.com/users/Sebasteuo/following{/other_user}",
+          "gists_url": "https://api.github.com/users/Sebasteuo/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/Sebasteuo/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/Sebasteuo/subscriptions",
+          "organizations_url": "https://api.github.com/users/Sebasteuo/orgs",
+          "repos_url": "https://api.github.com/users/Sebasteuo/repos",
+          "events_url": "https://api.github.com/users/Sebasteuo/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/Sebasteuo/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "type": "finder",
+        "state": "accepted"
+      }
+    ],
+    "collaborating_users": null,
+    "collaborating_teams": null,
+    "private_fork": null,
+    "comments": 0,
+    "cvss": {
+      "vector_string": null,
+      "score": null
+    }
+  }
+]

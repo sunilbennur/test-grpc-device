@@ -1,0 +1,13 @@
+# Default code owner for the repository
+* @astarche @reckenro @etm-mboehme
+
+# Owners for the build files
+/CMakeLists.txt      @astarche @reckenro @etm-mboehme
+/.github/**/*.yml    @astarche @reckenro @etm-mboehme
+
+# Codegen
+/generated           @reckenro @astarche @etm-mboehme
+/source/codegen/     @reckenro @astarche @etm-mboehme
+
+# Test
+/source/tests/       @reckenro @astarche @etm-mboehme
